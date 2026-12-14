@@ -6,7 +6,7 @@ object Dependencies {
   private val awsUtilsVersion = "0.1.65"
   private lazy val bouncyCastleVersion = "1.87"
 
-  lazy val awsSsm = "software.amazon.awssdk" % "ssm" % "2.60.3"
+  lazy val awsSsm = "software.amazon.awssdk" % "ssm" % "2.60.4"
   lazy val backendCheckUtils = "uk.gov.nationalarchives" %% "tdr-backend-checks-utils" % "0.1.253"
   lazy val scalaTest = "org.scalatest" %% "scalatest" % "3.2.20"
   lazy val circeCore = "io.circe" %% "circe-core" % circeVersion
@@ -14,7 +14,7 @@ object Dependencies {
   lazy val circeParser = "io.circe" %% "circe-parser" % circeVersion
   lazy val generatedGraphql = "uk.gov.nationalarchives" %% "tdr-generated-graphql" % "0.0.501"
   lazy val graphqlClient = "uk.gov.nationalarchives" %% "tdr-graphql-client" % "0.0.309"
-  lazy val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  lazy val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
   lazy val logback = "ch.qos.logback" % "logback-classic" % "1.6.8"
   lazy val logstashLogbackEncoder = "net.logstash.logback" % "logstash-logback-encoder" % "9.0"
   lazy val wiremockStandalone = "com.github.tomakehurst" % "wiremock-standalone" % "3.0.1"
